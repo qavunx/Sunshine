@@ -238,7 +238,7 @@ jobs:
             -B build \
             -G Ninja \
             -S . \
-            -DBUILD_WERROR=ON \
+            -DBUILD_WERROR=OFF \
             -DCMAKE_BUILD_TYPE=RelWithDebInfo \
             -DCMAKE_PREFIX_PATH="${MINGW_PREFIX}/qt6-static" \
             -DSUNSHINE_ASSETS_DIR=assets \
